@@ -5,8 +5,8 @@
 
 typedef enum {
     J_QUEUED,
-    J_RUNINIG,
-    J_CONE,
+    J_RUNING,
+    J_DONE,
     J_FAILED
 } job_s;
 
