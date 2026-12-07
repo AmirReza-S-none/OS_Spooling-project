@@ -53,3 +53,12 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# project
+test_*
+!test_*.c
+build/
+bin/
+spool/
+*.sock
+*.log
